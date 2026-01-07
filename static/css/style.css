@@ -1,0 +1,120 @@
+:root {
+    /* Refined Color Palette */
+    --bg-main: #0f172a;           /* Deep Midnight */
+    --bg-card: rgba(30, 41, 59, 0.8); 
+    --accent-primary: #a78bfa;    /* Bright Lavender (Better visibility than deep purple) */
+    --accent-secondary: #38bdf8;  /* Vivid Sky Blue */
+    
+    /* Text Colors - GUARANTEED VISIBILITY */
+    --text-primary: #ffffff;      /* Pure white for headings */
+    --text-secondary: #cbd5e1;    /* Light grey-blue for body text */
+    --text-muted: #94a3b8;        /* For less important info */
+    --glass-border: rgba(255, 255, 255, 0.15);
+}
+
+body {
+    background-color: var(--bg-main);
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(167, 139, 250, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(56, 189, 248, 0.12) 0px, transparent 50%);
+    color: var(--text-secondary); /* Sets default text to readable light grey */
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* Force headings to be bright white */
+h1, h2, h3, h4, h5, h6, .navbar-brand, .card-header {
+    color: var(--text-primary) !important;
+}
+
+/* Card Improvements */
+.card {
+    background: var(--bg-card);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+}
+
+.card-body {
+    color: var(--text-secondary); /* Ensures text inside cards is visible */
+}
+
+/* Table Visibility Fix */
+.table {
+    color: var(--text-secondary) !important;
+}
+
+.table thead th {
+    color: var(--text-primary);
+    border-bottom: 2px solid var(--glass-border);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--text-primary) !important;
+}
+
+/* FORM CONTROL FIX - This is where black text usually hides */
+.form-label {
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.form-control, .form-select {
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid var(--glass-border);
+    color: #ffffff !important; /* Forces typed text to be white */
+}
+
+.form-control::placeholder {
+    color: #64748b !important; /* Clear placeholder */
+}
+
+.form-control:focus {
+    background: #1e293b;
+    color: #ffffff;
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 0 4px rgba(167, 139, 250, 0.2);
+}
+
+/* List Group Fix */
+.list-group-item {
+    background-color: transparent;
+    border-color: var(--glass-border);
+    color: var(--text-secondary);
+}
+
+.list-group-item:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--text-primary);
+}
+
+/* Alert Visibility */
+.alert-info {
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid var(--accent-secondary);
+    color: var(--accent-secondary);
+}
+
+/* Modal Visibility */
+.modal-content {
+    background: #1e293b;
+    color: var(--text-secondary);
+    border: 1px solid var(--glass-border);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.modal-title {
+    color: var(--text-primary);
+}
+
+/* Navbar Links */
+.navbar-nav .nav-link {
+    color: var(--text-secondary) !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--text-primary) !important;
+}
